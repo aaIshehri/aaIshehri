@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm Abdullah Alshehri
+Management Information Systems graduate interested in data analytics and structured problem-solving. I enjoy working with real data and turning it into clear, useful insights.
+
+Currently focused on developing myself through hands-on projects and deepening my understanding of SQL, Power BI, and data analysis in general. I believe continuous learning and practical experience matter more than theory alone.
+
+Tools I use: SQL · Excel · Power BI · Python
+
+Reach me: abzalshehri9@gmail.com
